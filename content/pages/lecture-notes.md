@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides lecture summaries for the first two modules of
   the course. The third module is not available on MIT OpenCourseWare.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

@@ -5,8 +5,6 @@ description: This resource contains information regarding introduction to coordi
 file: /courses/5-35-introduction-to-experimental-chemistry-fall-2012/e4c967c831a50ee682b55a85422c1a67_MIT5_35F12_Module_2LS1.pdf
 file_size: 299926
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -2,8 +2,6 @@
 content_type: page
 description: This syllabus section provides the course description and information
   on meeting times, prerequisites, format, course modules, and grading.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -38,7 +36,7 @@ For most students, 5.35 will be the first formal laboratory course they will tak
 *   To foster collaborations with Chemistry faculty and learn about current work being done in their research labs as it relates to your lab work;
 *   To demonstrate that laboratory work can be both exciting and fun.
 
-This course is part of the [URIECA Curriculum](http://web.mit.edu/chemistry/www/academic/urieca.html) for Chemistry students at MIT, based on or linked to the current research of faculty in the department. In addition to the lectures and laboratory activities, this course includes laboratory quizzes, pre-lab preparation, and notebooks and reports. The entire curriculum consists of 12 modules, and 5.35 covers the first 3 modules:
+This course is part of the {{% resource_link "edf1de78-00f1-48a7-854e-783771309ec1" "URIECA Curriculum" %}} for Chemistry students at MIT, based on or linked to the current research of faculty in the department. In addition to the lectures and laboratory activities, this course includes laboratory quizzes, pre-lab preparation, and notebooks and reports. The entire curriculum consists of 12 modules, and 5.35 covers the first 3 modules:
 
 **Module 1 Fundamentals of Spectroscopy**  
 This experimental module provides an introduction to the fundamental principles of the most common types of spectroscopy, including UV-visible absorption and fluorescence, infrared, and nuclear magnetic resonance. Emphasis is on the principles of how light interacts with matter, a fundamental and hands-on understanding of how spectrometers work, and what can be learned through spectroscopy about prototype molecules and materials. Spectra of small organic molecules, native and denatured proteins, semiconductor quantum dots, and laser crystals are recorded and analyzed.  

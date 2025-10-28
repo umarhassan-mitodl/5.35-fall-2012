@@ -4,8 +4,6 @@ description: This file contains information regarding module 2 expectations.
 file: /courses/5-35-introduction-to-experimental-chemistry-fall-2012/dbc904cc3945c20ba86333f3c44dc00c_MIT5_35F12_Mod2_Expectatio.pdf
 file_size: 76045
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Laboratory Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
